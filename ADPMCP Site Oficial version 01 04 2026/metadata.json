@@ -1,0 +1,5 @@
+{
+  "name": "ADPMCP - Assembleia de Deus Pentecostal Ministério Comunhão e Plenitude",
+  "description": "Site oficial da Assembleia de Deus Pentecostal Ministério Comunhão e Plenitude (ADPMCP). Sede em Lubango, Huíla.",
+  "requestFramePermissions": ["geolocation"]
+}
